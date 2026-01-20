@@ -1,0 +1,243 @@
+.fri-img{
+    width: 500px;
+    height:500px;
+    padding: 15px;
+    flex: 0 0 500px;
+}
+.fri-img img{
+    width: 100%;
+}
+.fri-page{
+    display: flex;
+   background-color: white;
+}
+.fri-details{
+      padding-top: 70px;
+      padding-left: 35px;
+      font-size: x-large;
+      font-style: inherit;
+        
+}
+.fri-store{
+     color: rgb(14, 178, 233);
+     font-size:medium ;
+     margin-top: 3px;
+     transform-origin: left;
+}
+.fri-store:hover{
+    color: rgb(14, 136, 235);
+    text-decoration: underline;
+    transform: scale(1.01);
+    cursor: pointer;
+}
+ 
+ .fri-button1{
+      padding: 15px;
+      font-size: large; 
+       margin-right: 40px;
+       background-color: rgba(244, 222, 24, 0.756);
+       border-radius: 50px;
+       width: 150px;
+       height: 50px;
+       cursor: pointer;
+       color: black;
+      
+ }
+ .fri-button1:hover{
+    background-color: rgba(215, 146, 7, 0.586);
+ }
+ 
+ .fri-button2{
+     padding: 15px;
+     font-size: large;
+       border-radius: 25px;
+     background-color: rgb(248, 116, 8);
+      width: 150px;
+      height: 50px;
+        cursor: pointer;
+        color: black;
+ }
+ .fri-button2:hover{
+    background-color: rgb(214, 106, 18);
+    cursor: pointer;
+ }
+ .fri-about{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 20px;
+    font-size: large;
+ }
+ .fri-about h4{
+     margin-bottom: 10px;
+ }
+ .fri-about ul {
+    list-style-type: disc; /* Keeps the bullet points */
+    padding-left: 20px;    /* Change this to 15px or 20px to align the text or the bullets */
+    margin-left: 0;
+}
+.fri-stars{
+    color:goldenrod;
+    font-size: larger;
+    margin-right: 1px;
+}
+.fri-brought{
+    font-size: medium;
+    color: rgb(65, 64, 64);
+    margin-bottom: 12px;
+    
+}
+.fri-model{
+    margin-top: 18px !important;
+}
+.fri-price-section{
+    margin-bottom: 12px;
+    margin-top: 12px;
+}
+.fri-discount{
+    color: rgba(181, 15, 13, 0.826);
+    font-size: xx-large; 
+    padding-right: 7px;
+}
+.fri-rupee{
+    font-size: x-large;
+
+}
+.fri-final-price{
+    font-size: 25px;
+}
+.fri-mrp{
+    font-size: large;
+    color: grey;
+    text-decoration: line-through;
+   
+}
+.fri-main-price-section{
+    margin-bottom: 2px;
+}
+.fri-tax{
+    font-size: medium;
+   font-style:initial;
+   margin-bottom: 10px;
+} 
+.fri-emi-link{
+    color: rgb(14, 136, 235);
+}
+.fri-emi-link:hover{
+    color: rgb(6, 119, 212);
+    text-decoration: underline;
+    transform: scale(1.01);
+    cursor: pointer;
+}
+.fri-header1{
+    color: rgba(245, 231, 29, 0.859);
+    align-items: center;
+    justify-content: center;
+    border: 1px solid grey;
+    border-radius: 50%;
+    display: inline-flex;
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+.fri-offers-header{
+    margin-bottom: 10px;
+}
+.fri-card1{
+    font-size: medium;
+    border: 1px solid #d5d9d9;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+   margin-right: 20px;
+}
+.fri-card1-header{
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 7px;
+   
+}
+.fri-card1-p{
+    margin-bottom: 10px;
+}
+.fri-offer-link1{
+    color:  rgb(14, 136, 235);
+}
+.fri-offer-link1:hover{
+    color:  rgb(6, 119, 212);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.fri-card2{
+    font-size: medium;
+    border: 1px solid #d5d9d9;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+     margin-right: 20px;
+     
+}
+.fri-card2-header{
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+.fri-card2-p{
+    margin-bottom: 10px;
+}
+.fri-offer-link2{
+    color:  rgb(14, 136, 235);
+}
+.fri-offer-link2:hover{
+     color:  rgb(6, 119, 212);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.fri-card3{
+    font-size: medium;
+    border: 1px solid #d5d9d9;
+    border-radius: 10px;
+    padding: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+     
+}
+.fri-card3-header{
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+.fri-card3-p{
+    margin-bottom: 10px;
+}
+.fri-offer-link3{
+    color:  rgb(14, 136, 235);
+}
+.fri-offer-link3:hover{
+     color:  rgb(6, 119, 212);
+    text-decoration: underline;
+    cursor: pointer;
+}
+.fri-offer-cards{
+    display: flex;
+}
+.fri-offers-Container{
+    margin-bottom: 15px;
+}
+.fri-ends{
+       display: flex;
+}
+.fri-end1{
+    color: rgb(237, 69, 13);
+    font-size: large;
+}
+.fri-end2{
+    color: rgb(14, 136, 235);
+    font-size: large;
+}
+.fri-end2:hover{
+    color: rgb(5, 95, 169);
+    cursor: pointer;
+}

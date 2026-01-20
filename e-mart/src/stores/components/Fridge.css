@@ -1,0 +1,11 @@
+.fridge{
+    display: flex;
+     background-color: white;
+}
+.fridgeImg{
+    width: 80%;
+       padding: 15px;
+}
+.fridgePro{
+    width: 80%;
+}

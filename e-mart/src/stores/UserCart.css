@@ -1,0 +1,50 @@
+
+.cart-section{
+    display: flex;
+    padding: 10px;
+   
+}
+.cart-details{
+    padding: 35px;
+    padding-top: 45px;
+    font-size: larger;
+}
+.remove-btn{
+    margin-top: 20px;
+    width: 170px;
+    height: 37px;
+    border-radius: 22px;
+     background-color: rgb(4, 130, 59);
+    color: whitesmoke;
+    font-size: medium;
+    margin-right: 30px;
+}
+.remove-btn:hover{
+       cursor: pointer;
+       background-color: rgb(4, 112, 51);
+}
+.cart-items{
+    padding-left: 29px;
+    align-items: center;
+}
+.cart-price{
+   
+    color: rgb(173, 12, 12);
+}
+.cart-price svg{
+    font-size: medium;
+    margin-right: 2px;
+}
+.cart-img {
+    width: 200px;      /* Fixed width for the image container */
+    height: 200px;     /* Fixed height for the image container */
+    background-color: #f9f9f9; 
+    border-radius: 8px;
+    margin-right: 20px;
+    border: 1px solid #eee; /* Optional: adds a light border */
+}
+.cart-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Prevents tall clothes from stretching to fill the box */
+}

@@ -1,0 +1,127 @@
+import React from 'react'
+import { useParams } from 'react-router-dom'
+import { watchData } from '../stores/data/watch'
+import Navbar from "../stores/components/Navbar";
+import './WatchSingle.css';
+import { useCart } from '../stores/context/CartContext';
+
+const WatchSingle = () => {
+     const {id}=useParams()
+     const{cartItems,addToCart,removeFromCart}=useCart()
+    const product=watchData.find((item)=>item.id===id)
+     if (!product) {
+    return (
+      <>
+        <Navbar />
+        <div style={{ padding: "100px", textAlign: "center" }}>
+          <h2>Product Loading or Not Found...</h2>
+        </div>
+      </>
+    );
+  }
+   return (
+    <>
+      <Navbar />
+      <div className="wat-page">
+        <div className="wat-img">
+          <img src={product.image} alt="" />
+        </div>
+        <div className="wat-details">
+          <div className="wat-des">
+            <p>{product.description}</p>
+          </div>
+          <h4 className="wat-store">visit the store</h4>
+          <div className="wat-rating">
+            <span className="rating-box">
+              {product.rating}
+              <span className="wat-stars">★★★★☆</span>
+            </span>
+            <span className="reviewcount">({product.reviews})</span>
+          </div>
+          <h4 className="wat-brought"> 100+ brought in past month</h4>
+          <hr />
+          <div className="wat-price-section">
+            <div className="wat-main-price-section">
+              <span className="wat-discount">{product.discount}</span>
+              <span className="wat-rupee">₹</span>
+              <span className="wat-final-price">{product.price}</span>
+            </div>
+            M.R.P :<span className="wat-mrp">₹{product.mrp}</span>
+          </div>
+          <div className="wat-tax">
+            <div className="tax-info">Inclusive of all taxes</div>
+            <div>
+              <span className="emi-bold"> EMI</span>
+              <span> starts at ₹625. No Cost EMI available </span>
+              <span className="wat-emi-link">EMI options</span>
+            </div>
+          </div>
+          <div className="wat-offers-Container">
+            <div className="wat-offers-header">
+              <span className="wat-header1">% </span>
+              <span className="header2">offers</span>
+            </div>
+            <div className="wat-offer-cards">
+              <div className="wat-card1">
+                <h4 className="wat-card1-header">Cashback</h4>
+                <p>Upto ₹533.00</p>
+                <p>cashback as Amazon</p>
+                <p className="wat-card1-p">pay balance when...</p>
+                <div className="wat-offer-link1">
+                  <span className="card1-ender">1 offer </span>
+                  <span className="blue-arrow">›</span>
+                </div>
+              </div>
+              <div className="wat-card2">
+                <h4 className="wat-card2-header">No Cost EMI</h4>
+                <p>Upto ₹650.21 </p>
+                <p>intrest savings on</p>
+                <p className="wat-card2-p">select credit cards...</p>
+                <div className="wat-offer-link2">
+                  <span className="card2-ender">1 offer </span>
+                  <span className="blue-arrow">›</span>
+                </div>
+              </div>
+              <div className="wat-card3">
+                <h4 className="wat-card3-header">Bank Offer</h4>
+                <p>Upto ₹1000.00 </p>
+                <p>discount on select</p>
+                <p className="wat-card3-p"> credit cards...</p>
+                <div className="wat-offer-link3">
+                  <span className="card3-ender">1 offer </span>
+                  <span className="blue-arrow">›</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="wat-button">
+            <button  onClick={() => addToCart(product)} className="wat-button1"> Add to cart</button>
+            <button className="wat-button2"> Buy Now</button>
+          </div>
+          <div className="wat-about">
+            <h4>About this item</h4>
+            <ul>
+              {product.aboutItem ? (
+                product.aboutItem.split("|").map((point, watex) => {
+                  return (
+                    <li key={watex} style={{ marginBottom: "10px" }}>
+                      {point.trim()}{" "}
+                    </li>
+                  );
+                })
+              ) : (
+                <li>Nodetails available here</li>
+              )}
+            </ul>
+          </div>
+          <div className="wat-ends">
+            <span className="wat-end1">› </span>
+            <span className="wat-end2">see more product details</span>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+export default WatchSingle

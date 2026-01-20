@@ -1,0 +1,11 @@
+.speaker{
+    display:flex;
+     background-color: white;
+}
+.speakerImg{
+    width: 80%;
+       padding: 15px;
+}
+.speakerPro{
+    width: 80%;
+}

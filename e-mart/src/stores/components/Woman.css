@@ -1,0 +1,12 @@
+.woman{
+    display:flex;
+     background-color: white;
+}
+.womanImg{
+    width:80%;
+     padding: 15px;
+}
+
+.womanPro{
+    width:80%
+}

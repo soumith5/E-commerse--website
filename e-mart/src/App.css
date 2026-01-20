@@ -1,0 +1,153 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.navSection {
+  padding-left: 20px;
+  padding-right: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(71, 114, 7);
+  color: whitesmoke;
+  font-size: large;
+  height: 90px;
+}
+.user-text1{
+     font-size: medium;
+    margin-left: -7px;
+    cursor: pointer;
+}
+.user-text2{
+   font-size: medium;
+    margin-left: -2px;
+     cursor: pointer;
+}
+.user-text3{
+   font-size: medium;
+    margin-left: -20px;
+     cursor: pointer;
+}
+.user-text4{
+  font-size: medium;
+    margin-left: -15px;
+     cursor: pointer;
+}
+.user-cart{
+    align-items: center;
+}
+.cart{
+  font-size: larger;
+}
+.nav-icon{
+  font-size: large;
+  cursor: pointer;
+}
+.nav-link{
+   text-decoration: none !important;
+   color: whitesmoke !important;
+}
+.active-orange{
+  color: rgba(243, 74, 12, 0.947) !important;
+}
+
+.categories{
+  display: flex;
+  justify-content: space-between;
+  padding-left:8px;
+   padding-right:8px;
+  height: 55px;
+  font-size: large;
+   padding-top: 14px;
+   background-color: #555;
+   margin: none;
+   color: aliceblue;
+   
+}
+.categories ul{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 5px;
+  list-style: none;
+  text-align: center;
+}
+.categories li{
+  cursor: pointer;
+  padding: 1px 10px;
+  transition: 0.3s;
+  color: rgb(225, 213, 213);
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+.categories li:hover{
+  color:rgb(98, 219, 89);
+  transform: scale(1.1);
+  
+}
+.search {
+  position: relative; /* This allows us to position the icon inside */
+  display: flex;
+  align-items: center;
+}
+.search input {
+  height: 35px;
+  width: 480px;
+  border-radius: 25px;
+  outline: none;
+  border: none;
+  font-size: medium;
+  padding: 10px 40px 10px 15px;
+}
+.searchIcon {
+  position: absolute;
+  right: 15px; /* Moves icon to the right side of the bar */
+  color: #8b8787;  /* Dark grey color */
+  cursor: pointer;
+  font-size: 18px;
+}
+.searchIcon:hover{
+  color: rgb(16, 151, 7);
+  transform: scale(1.1);
+}
+.mobileBar {
+  display: flex;
+  padding-bottom: 25px;
+   background-color: white;
+}
+.mobileImg {
+  width: 80%;
+     padding: 15px;
+}
+.mobilePro {
+  width: 80%;
+}
+.mobileModel {
+  padding-left: 25px;
+}
+.mobilePrice {
+  padding-left: 28px;
+}
+.menBar {
+  display: flex;
+   background-color: white;
+}
+.menImg {
+  width: 80%;
+     padding: 15px;
+}
+.menPro {
+  width: 80%;
+}
+.header{
+  padding-left: 15px;
+  padding-top: 10px;
+}
+.body{
+  background-color: aliceblue;
+}
+html, body{
+  overscroll-behavior: none;
+}
+

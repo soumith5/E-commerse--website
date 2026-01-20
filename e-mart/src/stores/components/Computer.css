@@ -1,0 +1,11 @@
+.computer{
+    background-color: white;
+    display: flex;
+  
+}
+.computerImg{
+    width:80%;
+}
+.computerPro{
+    width:80%
+}

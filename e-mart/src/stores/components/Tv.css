@@ -1,0 +1,11 @@
+.tv{
+    display: flex;
+     background-color: white;
+}
+.tvImg{
+    width: 80%;
+    padding: 15px;
+}
+.tvPro{
+    width: 80%;
+}

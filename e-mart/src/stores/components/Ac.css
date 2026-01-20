@@ -1,0 +1,11 @@
+.ac{
+    display: flex;
+    background-color: white;
+}
+.acImg{
+    width: 80%;
+       padding: 15px;
+}
+.acPro{
+    width: 80%;
+}

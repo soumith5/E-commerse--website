@@ -1,0 +1,13 @@
+.speakerpage{
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    justify-content: space-between;
+    padding: 10px;
+    gap: 10px;
+}
+.speakerpageImg{
+    width:80%;
+}
+.speakerPagePro{
+    width: 100%;
+}

@@ -1,0 +1,13 @@
+.tvpage{
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    gap: 10px;
+    padding: 10px;
+    justify-content: space-between;
+}
+.tvpageImg{
+    width: 80%;
+}
+.tvpagePro{
+    width:100%;
+}

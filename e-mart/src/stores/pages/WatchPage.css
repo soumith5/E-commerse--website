@@ -1,0 +1,12 @@
+.watchpage{
+  display: grid;
+  grid-template-columns: repeat(4,300px);
+  justify-content: space-between;
+  gap: 10px;
+}
+.watchpageImg{
+    width: 80%;
+}
+.watchpagePro{
+    width: 100%;
+}

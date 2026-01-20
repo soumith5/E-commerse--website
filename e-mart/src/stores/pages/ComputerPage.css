@@ -1,0 +1,13 @@
+.computerpage{
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    gap: 10px;
+    padding: 10px;
+    justify-content: space-between;
+}
+.computerpageImg{
+    width:80%;
+}
+.computerpagePro{
+    width:100%;
+}

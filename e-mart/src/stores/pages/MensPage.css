@@ -1,0 +1,13 @@
+.menpage{
+    display: grid;
+    grid-template-columns: repeat(4,400px);
+    gap: 10px;
+    justify-content: space-between;
+    padding: 10px;
+}
+.menpageImg{
+    width: 80%;
+}
+.menpagePro{
+    width: 100%;
+}

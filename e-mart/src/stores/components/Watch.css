@@ -1,0 +1,11 @@
+.watch{
+    display: flex;
+     background-color: white;
+}
+.watchImg{
+    width: 80%;
+    padding: 15px;
+}
+.watchPro{
+    width:80%;
+}

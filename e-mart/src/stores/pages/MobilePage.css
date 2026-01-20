@@ -1,0 +1,10 @@
+.mobilepage{
+    display:grid;
+    grid-template-columns: repeat(4,300px);
+    gap: 20px;
+    justify-content: space-between;
+     padding:20px;
+}
+.mobilepagePro{
+     width: 100%;
+}

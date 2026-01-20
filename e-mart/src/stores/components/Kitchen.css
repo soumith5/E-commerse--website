@@ -1,0 +1,11 @@
+.kitchen{
+    display: flex;
+     background-color: white;
+}
+.kitchenImg{
+    width: 80%;
+       padding: 15px;
+}
+.kitchenPro{
+    width: 80%;
+}
